@@ -1,0 +1,133 @@
+{
+  "mission_type": "stage_choreography",
+  "environment_zone": "indoor_venue",
+  "cooldown_minutes": 12,
+  "circuit": {
+    "preset": "230v_16a",
+    "continuous_derating_factor": 0.80,
+    "power_factor": 0.92,
+    "charger_efficiency": 0.88
+  },
+  "fleet": [
+    {
+      "unit_id": "g1-show-01",
+      "model": "g1",
+      "ownership": "new",
+      "soc_start_pct": 20,
+      "battery_temp_c": 34.0,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 14,
+        "soh_pct": 98.0,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    },
+    {
+      "unit_id": "g1-show-02",
+      "model": "g1",
+      "ownership": "preowned",
+      "soc_start_pct": 22,
+      "battery_temp_c": 36.0,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 21,
+        "soh_pct": 93.5,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    },
+    {
+      "unit_id": "g1-show-03",
+      "model": "g1_edu",
+      "ownership": "new",
+      "soc_start_pct": 18,
+      "battery_temp_c": 35.0,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 12,
+        "soh_pct": 97.5,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    },
+    {
+      "unit_id": "r1-show-04",
+      "model": "r1",
+      "ownership": "preowned",
+      "soc_start_pct": 25,
+      "battery_temp_c": 33.5,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 18,
+        "soh_pct": 94.0,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    },
+    {
+      "unit_id": "g1-show-05",
+      "model": "g1",
+      "ownership": "new",
+      "soc_start_pct": 15,
+      "battery_temp_c": 34.5,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 15,
+        "soh_pct": 98.5,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    },
+    {
+      "unit_id": "g1-show-06",
+      "model": "g1",
+      "ownership": "new",
+      "soc_start_pct": 19,
+      "battery_temp_c": 35.2,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 16,
+        "soh_pct": 96.5,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    },
+    {
+      "unit_id": "g1-show-07",
+      "model": "g1",
+      "ownership": "new",
+      "soc_start_pct": 24,
+      "battery_temp_c": 33.0,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 13,
+        "soh_pct": 99.0,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    },
+    {
+      "unit_id": "r1-show-08",
+      "model": "r1",
+      "ownership": "preowned",
+      "soc_start_pct": 28,
+      "battery_temp_c": 32.0,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 20,
+        "soh_pct": 92.5,
+        "charger_pin_burn_or_arc": false,
+        "fan_airflow_ok": true,
+        "adapter_sn_matched": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>unitree-fleet-charging-breaker-power-planner | GUMA Robots &amp; JiFuBao</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
+    h1, h2 { color: #111827; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
+    pre { background: #111827; color: #f9fafb; padding: 14px 16px; border-radius: 8px; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+    th, td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; }
+    th { background: #f9fafb; }
+    .note { background: #eff6ff; border-left: 4px solid #2563eb; padding: 10px 14px; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <h1>unitree-fleet-charging-breaker-power-planner</h1>
+  <p>Zero-dependency Python <code>110V/230V 16A/32A</code> breaker load planner, staggered charging wave scheduler, <code>10-15 min</code> thermal cooldown guard, and JiFuBao 48-point charger/BMS acceptance CLI for multi-unit Unitree fleets.</p>
+  <div class="note">
+    <strong>Truthful Pricing &amp; Hardware Boundaries:</strong> Zero fabricated catalog or rental prices (<code>custom_quote_only</code>). Only <code>G1</code>/<code>R1</code> perform commercial stage dance (no <code>H2</code> stage dance). Standard <code>B2</code>/<code>B2-W</code>/<code>Go2-W</code> are <code>IP67</code> only (not ATEX/Ex); hazardous Zone 1/2 requires certified <code>B2-Ex</code>.
+  </div>
+  <h2>Supported Breaker Presets (80% Continuous Rule)</h2>
+  <table>
+    <thead><tr><th>Preset</th><th>Nominal VA</th><th>80% Safe Continuous VA</th><th>Safe Amps</th></tr></thead>
+    <tbody>
+      <tr><td><code>110v_16a</code></td><td>1,760 VA</td><td>1,408 VA</td><td>12.80 A</td></tr>
+      <tr><td><code>120v_20a</code></td><td>2,400 VA</td><td>1,920 VA</td><td>16.00 A</td></tr>
+      <tr><td><code>230v_16a</code></td><td>3,680 VA</td><td>2,944 VA</td><td>12.80 A</td></tr>
+      <tr><td><code>230v_32a</code></td><td>7,360 VA</td><td>5,888 VA</td><td>25.60 A</td></tr>
+    </tbody>
+  </table>
+  <h2>CLI Usage</h2>
+  <pre>PYTHONPATH=src python3 -m unitree_breaker_planner.cli demo
+PYTHONPATH=src python3 -m unitree_breaker_planner.cli plan examples/g1_r1_show_230v16a_pass.json --json
+PYTHONPATH=src python3 -m unitree_breaker_planner.cli plan examples/b2_ip67_110v_overload_reject.json
+PYTHONPATH=src python3 -m unittest discover -s tests -v</pre>
+  <p>
+    <a href="https://github.com/guma-robots/unitree-fleet-charging-breaker-power-planner">GitHub Repository</a> ·
+    <a href="https://www.lllrobots.com/?utm_source=github&utm_medium=pages&utm_campaign=unitree-fleet-charging-breaker-power-planner">GUMA Robots</a> ·
+    <a href="https://goomrobot.com/?utm_source=github&utm_medium=pages&utm_campaign=unitree-fleet-charging-breaker-power-planner">GoOM Robot</a> ·
+    <a href="https://robotandpet.com/?utm_source=github&utm_medium=pages&utm_campaign=unitree-fleet-charging-breaker-power-planner">JiFuBao 48-Pt Pre-Owned</a>
+  </p>
+</body>
+</html>

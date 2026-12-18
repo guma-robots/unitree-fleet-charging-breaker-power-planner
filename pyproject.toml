@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-fleet-charging-breaker-power-planner"
+version = "1.0.0"
+description = "Zero-dependency Python 110V/230V 16A/32A breaker charging load planner, staggered wave scheduler, 10-15 min cooldown guard & 48-pt BMS audit CLI for Unitree fleets"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }]
+keywords = ["unitree", "unitree-g1", "unitree-r1", "unitree-go2", "unitree-b2", "charging-planner", "breaker-load", "bms-audit", "fleet-operations", "python"]
+
+[project.scripts]
+unitree-breaker-planner = "unitree_breaker_planner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

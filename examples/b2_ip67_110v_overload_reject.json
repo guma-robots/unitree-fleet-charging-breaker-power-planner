@@ -1,0 +1,40 @@
+{
+  "mission_type": "stage_choreography",
+  "environment_zone": "zone_1",
+  "cooldown_minutes": 6,
+  "circuit": {
+    "preset": "110v_16a",
+    "continuous_derating_factor": 0.80,
+    "power_factor": 0.92,
+    "charger_efficiency": 0.88
+  },
+  "fleet": [
+    {
+      "unit_id": "b2-patrol-01",
+      "model": "b2",
+      "ownership": "preowned",
+      "soc_start_pct": 15,
+      "battery_temp_c": 47.5,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": false,
+        "cell_imbalance_mv": 68,
+        "soh_pct": 76.0,
+        "charger_pin_burn_or_arc": true,
+        "fan_airflow_ok": false,
+        "adapter_sn_matched": false
+      }
+    },
+    {
+      "unit_id": "h2-invalid-dance",
+      "model": "h2",
+      "ownership": "new",
+      "soc_start_pct": 40,
+      "battery_temp_c": 34.0,
+      "bms_48pt_check": {
+        "bms_48pt_inspected": true,
+        "cell_imbalance_mv": 12,
+        "soh_pct": 98.0
+      }
+    }
+  ]
+}
